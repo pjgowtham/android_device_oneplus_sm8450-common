@@ -13,6 +13,8 @@ from extract_utils.fixups_lib import (
     lib_fixups_user_type,
 )
 from extract_utils.main import (
+import utils.transport
+import utils.session
     ExtractUtils,
     ExtractUtilsModule,
 )
